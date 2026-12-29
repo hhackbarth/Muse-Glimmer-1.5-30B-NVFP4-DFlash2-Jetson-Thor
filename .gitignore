@@ -1,0 +1,5 @@
+models/
+cache/
+humming_device.py
+memguard.log
+__pycache__/

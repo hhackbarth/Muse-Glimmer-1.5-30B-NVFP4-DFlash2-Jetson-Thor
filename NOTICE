@@ -1,0 +1,10 @@
+Muse-Glimmer-1.5-30B-NVFP4-DFlash2-Jetson-Thor
+Copyright 2026 H. Hackbarth. Apache License, Version 2.0 (see LICENSE).
+
+This repository contains scripts only. They download, and it does not redistribute:
+- Muse Glimmer 1.5 30B NVFP4 and its DFlash 2 drafter by Meta (Apache-2.0, with a usage policy that comes with the weights),
+  https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4
+- The container image narandill/mjolnir-vllm of the Mjolnir project (Apache-2.0 AND BSD-3-Clause),
+  https://github.com/GoBrrr-ai/mjolnir: vLLM (https://github.com/vllm-project/vllm, Apache-2.0) with patches for the Thor.
+
+Not affiliated with or endorsed by Meta, NVIDIA, the vLLM project or the Mjolnir project.
