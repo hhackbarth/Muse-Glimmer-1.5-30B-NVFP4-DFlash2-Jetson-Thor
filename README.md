@@ -12,7 +12,7 @@ untested.
 You need Docker with the NVIDIA runtime, about 60 GB of free disk space, and about 72 GiB of free memory.
 
 ```bash
-git clone <this repository> && cd Muse-Glimmer-1.5-30B-NVFP4-DFlash2-Jetson-Thor
+git clone https://github.com/hhackbarth/Muse-Glimmer-1.5-30B-NVFP4-DFlash2-Jetson-Thor.git && cd Muse-Glimmer-1.5-30B-NVFP4-DFlash2-Jetson-Thor
 ./setup.sh          # pulls the image (11 GB), downloads 19 GB of weights, checks and prepares them
 ./run.sh start      # about 6 minutes the first time, then about 3
 ```
